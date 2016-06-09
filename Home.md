@@ -7,7 +7,8 @@ The above gives a visual understanding of what this project sets to achieve. A s
 To use and or test out this you must have an AWS account. To register for an AWS account please refer to https://aws.amazon.com/getting-started/
 
 After you have registered an AWS account. In order to run the example provided in this project you will need to have some understanding of the following services:
-1. S3 - 
+
+1. S3 - http://docs.aws.amazon.com/AmazonS3/latest/gsg/GetStartedWithS3.html
 2. Dynamodb - http://docs.aws.amazon.com/amazondynamodb/latest/gettingstartedguide/Welcome.html
 3. Lambda - http://docs.aws.amazon.com/lambda/latest/dg/getting-started.html
 4. RedShift - http://docs.aws.amazon.com/redshift/latest/gsg/getting-started.html
@@ -17,13 +18,11 @@ Redshift S3 Files Lambda Loader with KMS Encryption
 
 Requirements:
 
-    Redshift cluster and a redshift table
-
-    Dynamodb table
-
-    KMS key
-
-    S3 bucket
+ 1. Create a RedShift cluster and a redshift table in your cluster
+ 2. Create a Dynamodb table as specified below
+ 3. Create a KMS Key that will be use to encrypt your credentials in the S3 bucket.
+ 4. Create an S3 bucket to house your configuration details as will be detailed in below documentation.
+   
 
     Encrypt your database userid, password, access key and secret key using the tool (ConfigKeysGenerator.java) provided to create the configuration file. A file redl0ader_ciphertext.txt is created in the root directory
 
